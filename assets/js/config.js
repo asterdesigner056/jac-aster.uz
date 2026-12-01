@@ -94,7 +94,7 @@ window.MODELS = [
       { ru: 'Панорамная крыша', uz: 'Panoramali tom' },
       { ru: 'Приборная панель 12,3″ и сенсорный экран 12,3″', uz: '12,3″ asboblar paneli va 12,3″ sensorli ekran' },
       { ru: 'Камера кругового обзора 360°', uz: '360° aylanma koʻrinish kamerasi' },
-      { ru: 'ABS, EBD, ESP, HAC', uz: 'ABS, EBD, ESP, HAC' },
+      { ru: 'ABS, EBD, ESC, HBA', uz: 'ABS, EBD, ESC, HBA' },
       { ru: 'Умные светодиодные фары', uz: 'Aqlli LED faralar' },
       { ru: 'Диски R19, шины 235/50 R19', uz: 'R19 disklar, 235/50 R19 shinalar' }
     ],
@@ -118,7 +118,7 @@ window.MODELS = [
         [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '235/50 R19', uz: '235/50 R19' }]
       ]},
       { group: { ru: 'Безопасность и комфорт', uz: 'Xavfsizlik va qulaylik' }, rows: [
-        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, EBD, ESP, HAC', uz: 'ABS, EBD, ESP, HAC' }],
+        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, EBD, ESC, HBA', uz: 'ABS, EBD, ESC, HBA' }],
         [{ ru: 'Камера', uz: 'Kamera' }, { ru: 'Круговой обзор 360°', uz: '360° aylanma koʻrinish' }],
         [{ ru: 'Экраны', uz: 'Ekranlar' }, { ru: '12,3″ + 12,3″', uz: '12,3″ + 12,3″' }],
         [{ ru: 'Крыша', uz: 'Tom' }, { ru: 'Панорамная', uz: 'Panoramali' }]
@@ -160,16 +160,16 @@ window.MODELS = [
     trims: [
       {
         name: '4×4',
-        retail: null,      // ⚠️ впишите цену из прайса, например 299000000
+        retail: 356800000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
         special: null,
         note: { ru: '5 мест · 2.0T · 6МКПП · полный привод', uz: '5 oʻrindiq · 2.0T · 6MT · toʻliq yuritma' }
       }
     ],
 
     stats: [
-      { value: 177, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 191, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
       { value: 6,   unit: { ru: 'МКПП', uz: 'MT' },   label: { ru: 'ступеней', uz: 'pogʻona' } },
-      { value: 220, unit: { ru: 'мм', uz: 'mm' },     label: { ru: 'клиренс', uz: 'yoʻl tirqishi' } },
+      { value: 210, unit: { ru: 'мм', uz: 'mm' },     label: { ru: 'клиренс', uz: 'yoʻl tirqishi' } },
       { value: 4,   unit: { ru: '×4', uz: '×4' },     label: { ru: 'полный привод', uz: 'toʻliq yuritma' } }
     ],
 
@@ -185,17 +185,17 @@ window.MODELS = [
     specs: [
       { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
         [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин, турбо', uz: '2.0 l, benzin, turbo' }],
-        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '177 л.с.', uz: '177 o.k.' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '191 л.с.', uz: '191 o.k.' }],
         [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '6-ступенчатая механика', uz: '6 pogʻonali mexanika' }],
         [{ ru: 'Привод', uz: 'Yuritma' }, { ru: 'Полный 4×4', uz: 'Toʻliq 4×4' }],
-        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '75 л', uz: '75 l' }]
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '76 л', uz: '76 l' }]
       ]},
       { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
         [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Пикап, двойная кабина', uz: 'Pikap, ikki qatorli kabina' }],
         [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '5', uz: '5' }],
         [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5325 × 1880 × 1830 мм', uz: '5325 × 1880 × 1830 mm' }],
         [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3090 мм', uz: '3090 mm' }],
-        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '220 мм', uz: '220 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '210 мм', uz: '210 mm' }],
         [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '265/60 R18', uz: '265/60 R18' }]
       ]}
     ],
@@ -228,10 +228,10 @@ window.MODELS = [
 
     trims: [
       {
-        name: '8+1',
-        retail: null,      // ⚠️ впишите цену из прайса
+        name: 'Luxe',
+        retail: 286000000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
         special: null,
-        note: { ru: '9 мест (8+1) · 2.0 бензин · 5МКПП', uz: '9 oʻrindiq (8+1) · 2.0 benzin · 5MT' }
+        note: { ru: '9 мест (2+2+2+3) · 2.0 бензин 144 л.с. · 5МКПП', uz: '9 oʻrindiq (2+2+2+3) · 2.0 benzin 144 o.k. · 5MT' }
       }
     ],
 
@@ -243,7 +243,7 @@ window.MODELS = [
     ],
 
     features: [
-      { ru: '9 мест: водитель + 8 пассажиров', uz: '9 oʻrindiq: haydovchi + 8 yoʻlovchi' },
+      { ru: '9 мест: 2 + 2 + 2 + 3', uz: '9 oʻrindiq: 2 + 2 + 2 + 3' },
       { ru: 'Сдвижная боковая дверь', uz: 'Surilma yon eshik' },
       { ru: 'Кресла с подголовниками и ремнями безопасности', uz: 'Bosh tayanchli va xavfsizlik kamarli kreslolar' },
       { ru: 'Тонированные стёкла салона', uz: 'Tonirovkali salon oynalari' },
@@ -254,13 +254,18 @@ window.MODELS = [
     specs: [
       { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
         [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин', uz: '2.0 l, benzin' }],
-        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '5-ступенчатая механика', uz: '5 pogʻonali mexanika' }]
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '144 л.с.', uz: '144 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '5-ступенчатая механика', uz: '5 pogʻonali mexanika' }],
+        [{ ru: 'Расход топлива', uz: 'Yoqilgʻi sarfi' }, { ru: 'до 9,5 л/100 км', uz: '9,5 l/100 km gacha' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '80 л', uz: '80 l' }]
       ]},
       { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
         [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Микроавтобус', uz: 'Mikroavtobus' }],
-        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '9 (8+1)', uz: '9 (8+1)' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '9 (2+2+2+3)', uz: '9 (2+2+2+3)' }],
         [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5200 × 1890 × 1970 мм', uz: '5200 × 1890 × 1970 mm' }],
-        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3080 мм', uz: '3080 mm' }]
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3080 мм', uz: '3080 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '160 мм', uz: '160 mm' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '215/65 R16', uz: '215/65 R16' }]
       ]}
     ],
 
@@ -289,16 +294,16 @@ window.MODELS = [
 
     trims: [
       {
-        name: 'Plus',
-        retail: null,      // ⚠️ впишите цену из прайса
+        name: 'Comfort',
+        retail: 226233000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
         special: null,
-        note: { ru: '9 мест · 1.8 бензин 133 л.с. · 5МКПП', uz: '9 oʻrindiq · 1.8 benzin 133 o.k. · 5MT' }
+        note: { ru: '9 мест · 1.8 бензин 134 л.с. · 5МКПП', uz: '9 oʻrindiq · 1.8 benzin 134 o.k. · 5MT' }
       }
     ],
 
     stats: [
       { value: 9,    unit: { ru: 'мест', uz: 'oʻrin' }, label: { ru: 'в салоне', uz: 'salonda' } },
-      { value: 133,  unit: { ru: 'л.с.', uz: 'o.k.' },  label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 134,  unit: { ru: 'л.с.', uz: 'o.k.' },  label: { ru: 'мощность', uz: 'quvvat' } },
       { value: 3110, unit: { ru: 'мм', uz: 'mm' },      label: { ru: 'колёсная база', uz: 'gʻildirak bazasi' } },
       { value: 8.5,  unit: { ru: 'л', uz: 'l' },        label: { ru: 'расход на 100 км', uz: '100 km ga sarf' }, decimals: 1 }
     ],
@@ -315,7 +320,7 @@ window.MODELS = [
     specs: [
       { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
         [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '1.8 л, бензин', uz: '1.8 l, benzin' }],
-        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '133 л.с. (98 кВт)', uz: '133 o.k. (98 kVt)' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '134 л.с.', uz: '134 o.k.' }],
         [{ ru: 'Крутящий момент', uz: 'Aylantiruvchi moment' }, { ru: '182 Н·м', uz: '182 N·m' }],
         [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '5-ступенчатая механика', uz: '5 pogʻonali mexanika' }],
         [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '55 л', uz: '55 l' }]
@@ -325,6 +330,7 @@ window.MODELS = [
         [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '9', uz: '9' }],
         [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5115 × 1765 × 1900 мм', uz: '5115 × 1765 × 1900 mm' }],
         [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3110 мм', uz: '3110 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '160 мм', uz: '160 mm' }],
         [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '205/65 R15', uz: '205/65 R15' }]
       ]}
     ],
