@@ -31,8 +31,8 @@ window.SITE = {
 
   // ⚠️ ПРОВЕРЬТЕ часы работы — указаны примерные
   hours: {
-    ru: 'Ежедневно: 09:00 – 19:00',
-    uz: 'Har kuni: 09:00 – 19:00'
+    ru: 'Ежедневно, без выходных: 09:00 – 20:00',
+    uz: 'Har kuni, dam olish kunlarisiz: 09:00 – 20:00'
   },
 
   instagram: 'https://www.instagram.com/jac_samarqand_aster/',
