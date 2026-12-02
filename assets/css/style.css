@@ -788,3 +788,5 @@ dialog::backdrop { background: rgba(10, 30, 40, .55); }
 /* фото цветов на белом фоне (с тенью): белое сливается с фоном блока */
 .stage__car img, .modal__media img, .model-picker img { mix-blend-mode: multiply; }
 .js-pricelist .icon { width: 18px; height: 18px; margin-right: 8px; }
+.contacts__actions .btn .icon { width: 18px; height: 18px; margin-right: 8px; }
+@media (min-width: 1024px) and (max-width: 1279px) { .header__actions { gap: 14px; } .header__phone { display: none; } }

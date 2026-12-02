@@ -437,7 +437,7 @@
   /* ======================================================================
      11. ФОРМЫ И ОТПРАВКА ЗАЯВОК В CRM
      ====================================================================== */
-  var TYPE_LABEL_RU = { booking: 'Бронирование', testdrive: 'Тест-драйв', credit: 'Кредит', price: 'Узнать цену' };
+  var TYPE_LABEL_RU = { booking: 'Бронирование', callback: 'Заказ звонка', testdrive: 'Тест-драйв', credit: 'Кредит', price: 'Узнать цену' };
 
   // UTM-метки из рекламы: запоминаем на всю сессию
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
@@ -560,17 +560,19 @@
       : [TYPE_LABEL_RU[type] || type, 'Модель не выбрана', userComment];
     comment = comment.filter(Boolean).join(' | ');
 
+    // Формат заявки — как в примере CRM Oktell:
+    // {"fio","phone","comment","marka","model","website","city","language","utm_source","utm_medium","utm_campaign","utm_content","utm_term"}
     var payload = {
-      fio: form.elements.fio ? form.elements.fio.value.trim() : (lang === 'uz' ? 'Saytdan mijoz' : 'Клиент с сайта'),  // имени в форме нет — CRM получает подпись
-      phone: phoneFormat(phoneDigits(form.elements.phone.value)),
-      comment: comment,
-      marka: SITE.api.marka,
-      model: m ? m.apiModel : '',
-      website: SITE.api.website,
-      city: SITE.api.city,
-      language: lang.toUpperCase(),
-      utm_source: utm.utm_source, utm_medium: utm.utm_medium, utm_campaign: utm.utm_campaign,
-      utm_content: utm.utm_content, utm_term: utm.utm_term
+      fio: form.elements.fio ? form.elements.fio.value.trim() : '',
+      phone: phoneFormat(phoneDigits(form.elements.phone.value)),   // «+998 (97) 521 32 32»
+      comment: comment,                                             // тип заявки | модель | цвет
+      marka: SITE.api.marka,                                        // «jac»
+      model: m ? m.apiModel : '',                                   // «JS8», «T8», «M4», «M3»
+      website: SITE.api.website,                                    // «jac-aster.uz»
+      city: SITE.api.city,                                          // «samarqand»
+      language: lang.toUpperCase(),                                 // «RU» / «UZ»
+      utm_source: utm.utm_source || '', utm_medium: utm.utm_medium || '', utm_campaign: utm.utm_campaign || '',
+      utm_content: utm.utm_content || '', utm_term: utm.utm_term || ''
     };
 
     var btn = $('.lead-form__submit', form), txt = $('.btn__text', btn);
@@ -636,6 +638,11 @@
       var type = b.getAttribute('data-type') || 'booking';
       formSet(modalForm, modelId, type);
       setModalImage(modelId);
+      // заголовок окна: «Забронировать» или «Заказать звонок»
+      var mt = $('#modal-title'), ml = $('.modal__lead', $('#bookingModal'));
+      var tk = type === 'callback' ? 'form.callback' : 'form.modal';
+      mt.setAttribute('data-i18n', tk + '.title'); mt.textContent = t(tk + '.title');
+      if (ml) { ml.setAttribute('data-i18n', tk + '.lead'); ml.textContent = t(tk + '.lead'); }
       closeMenu();
       openDialog($('#bookingModal'));
       setTimeout(function () { var f = modalForm.elements.fio; if (f && window.innerWidth > 1023) f.focus(); }, 350);
