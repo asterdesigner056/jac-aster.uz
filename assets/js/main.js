@@ -575,6 +575,7 @@
     };
 
     var btn = $('.lead-form__submit', form), txt = $('.btn__text', btn);
+    if (btn.classList.contains('is-loading')) return;   // защита от двойной отправки
     btn.classList.add('is-loading'); txt.textContent = t('form.sending');
     sendLead(payload).then(function () {
       form.reset(); formSet(form, modelId, type);
@@ -582,7 +583,7 @@
       var modal = form.closest('dialog'); if (modal) closeDialog(modal, true);
       setTimeout(function () { openDialog($('#successModal')); }, modal ? 320 : 0);
       // Цели для аналитики (если подключите Google Analytics / Яндекс.Метрику)
-      try { if (window.gtag) window.gtag('event', 'generate_lead', { model: m.apiModel, type: type }); } catch (er) { /* */ }
+      try { if (window.gtag) window.gtag('event', 'generate_lead', { model: m ? m.apiModel : '', type: type }); } catch (er) { /* */ }
       try { if (window.ym && window.YM_ID) window.ym(window.YM_ID, 'reachGoal', 'lead'); } catch (er) { /* */ }
     }).catch(function () {
       errBox.textContent = t('form.err.send') + ' ' + SITE.phoneDisplay;
