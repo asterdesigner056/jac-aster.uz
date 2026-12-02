@@ -149,14 +149,11 @@
     var trimChips = m.trims.length > 1 ? '<div class="chips" data-trims>' + m.trims.map(function (x, i) {
       return '<button type="button" class="chip" aria-pressed="' + (i === (trimIdx || 0)) + '" data-trim="' + i + '">' + esc(x.name) + '</button>';
     }).join('') + '</div>' : '';
-    var priceHTML = !tr.retail && !tr.special
+    // На сайте показываем только цену при прямой покупке (special); розничная цена не выводится
+    var direct = tr.special || tr.retail;
+    var priceHTML = !direct
       ? '<div class="price-box__row"><span class="price-box__label">' + bk('model.price') + '</span><b class="price-box__new price-box__new--request">' + bk('price.request') + '</b></div>'
-      : tr.special
-      ? '<div class="price-box__row"><span class="price-box__label">' + bk('model.price') + '</span><span class="price-box__old">' + money(tr.retail) + '</span></div>' +
-        '<div class="price-box__row"><span class="price-box__label">' + bk('model.special') + '</span><b class="price-box__new">' + fmt(tr.special) + ' <small>' + bk('currency') + '</small></b>' +
-        '<span class="price-box__badge">' + bk('model.special.note') + '</span>' +
-        (tr.retail > tr.special ? '<span class="price-box__save">' + bk('model.save') + ': ' + money(tr.retail - tr.special) + '</span>' : '') + '</div>'
-      : '<div class="price-box__row"><span class="price-box__label">' + bk('model.price') + '</span><b class="price-box__new">' + fmt(tr.retail) + ' <small>' + bk('currency') + '</small></b></div>';
+      : '<div class="price-box__row"><span class="price-box__label">' + bk('model.price') + '</span><b class="price-box__new">' + fmt(direct) + ' <small>' + bk('currency') + '</small></b></div>';
     return '' +
       '<div class="price-box">' +
         trimChips +

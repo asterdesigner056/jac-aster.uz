@@ -70,8 +70,9 @@ window.MODELS = [
     slogan:   { ru: 'Семь мест. Ноль компромиссов', uz: 'Yetti oʻrindiq. Murosasiz' },
 
     /* --- ЦЕНЫ И КОМПЛЕКТАЦИИ ---
-       retail  — розничная цена (сум). Если цены пока нет — поставьте null (будет «Цена по запросу»)
-       special — спец. цена (сум), только при прямой покупке. Если нет — поставьте null */
+       special — цена при прямой покупке (сум). Именно она показывается на сайте.
+       retail  — розничная цена (сум), на сайте НЕ показывается (только для справки).
+       Если цены нет — поставьте null в оба поля (будет «Цена по запросу») */
     trims: [
       {
         name: 'Flagship+',
@@ -160,8 +161,8 @@ window.MODELS = [
     trims: [
       {
         name: '4×4',
-        retail: 356800000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
-        special: null,
+        retail: null,
+        special: 356800000,  // цена при прямой покупке (декабрь 2026)
         note: { ru: '5 мест · 2.0T · 6МКПП · полный привод', uz: '5 oʻrindiq · 2.0T · 6MT · toʻliq yuritma' }
       }
     ],
@@ -229,8 +230,8 @@ window.MODELS = [
     trims: [
       {
         name: 'Luxe',
-        retail: 286000000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
-        special: null,
+        retail: null,
+        special: 286000000,  // цена при прямой покупке (декабрь 2026)
         note: { ru: '9 мест (2+2+2+3) · 2.0 бензин 144 л.с. · 5МКПП', uz: '9 oʻrindiq (2+2+2+3) · 2.0 benzin 144 o.k. · 5MT' }
       }
     ],
@@ -295,8 +296,8 @@ window.MODELS = [
     trims: [
       {
         name: 'Comfort',
-        retail: 226233000,  // цена JAC Motors Toshkent (jacmotors.uz), декабрь 2026
-        special: null,
+        retail: null,
+        special: 226233000,  // цена при прямой покупке (декабрь 2026)
         note: { ru: '9 мест · 1.8 бензин 134 л.с. · 5МКПП', uz: '9 oʻrindiq · 1.8 benzin 134 o.k. · 5MT' }
       }
     ],
