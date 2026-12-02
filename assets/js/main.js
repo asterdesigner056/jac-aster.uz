@@ -68,6 +68,7 @@
     });
     $$('[data-ru]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang) || el.getAttribute('data-ru'); });
     $$('.js-from').forEach(function (el) { el.innerHTML = fromPriceText(+el.getAttribute('data-p')); });
+    $$('.js-pricelist').forEach(function (el) { el.href = 'assets/docs/JAC_' + el.getAttribute('data-model').toUpperCase() + '_katalog_' + (lang === 'uz' ? 'UZ' : 'RU') + '.pdf'; el.lastChild.textContent = t('cta.pricelist'); });
     $$('[data-alt-ru]').forEach(function (el) { el.alt = el.getAttribute('data-alt-' + lang) || el.getAttribute('data-alt-ru'); });
     $$('[data-title-ru]').forEach(function (el) { var v = el.getAttribute('data-title-' + lang) || el.getAttribute('data-title-ru'); el.title = v; el.setAttribute('aria-label', v); });
 
@@ -162,7 +163,8 @@
         priceHTML +
         '<div class="price-box__actions">' +
           '<button type="button" class="btn btn--light btn--lg js-open-booking" data-model="' + m.id + '">' + bk('cta.book') + '</button>' +
-          '<button type="button" class="btn btn--ghost js-open-booking" data-model="' + m.id + '" data-type="testdrive">' + bk('cta.testdrive') + '</button>' +
+          // Прайс-лист: PDF-каталог модели на языке сайта (assets/docs/JAC_<МОДЕЛЬ>_katalog_RU|UZ.pdf)
+          '<a class="btn btn--ghost js-pricelist" data-model="' + m.id + '" href="assets/docs/JAC_' + m.id.toUpperCase() + '_katalog_' + (lang === 'uz' ? 'UZ' : 'RU') + '.pdf" target="_blank" rel="noopener" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>' + bk('cta.pricelist') + '</a>' +
         '</div>' +
       '</div>';
   }
