@@ -130,9 +130,9 @@ window.MODELS = [
        чтобы включить снова: spin: { cols: 7, rows: 7, frames: 49, frameW: 533, frameH: 237, startFrame: 10 } */
     spin: null,  // 360° отключено: в блоке цвета статичные фото c-*.webp (спрайты 360-*.webp оставлены в папке)
     colors: [
-      { name: { ru: 'Чёрный', uz: 'Qora' },  hex: '#141414', img: 'assets/img/js8/c-black.webp?v=2', sprite: 'assets/img/js8/360-black.webp?v=2' },
-      { name: { ru: 'Белый', uz: 'Oq' },     hex: '#f2f2f2', img: 'assets/img/js8/c-white.webp?v=2', sprite: 'assets/img/js8/360-white.webp?v=2' },
-      { name: { ru: 'Красный', uz: 'Qizil' }, hex: '#a3141d', img: 'assets/img/js8/c-red.webp?v=2',   sprite: 'assets/img/js8/360-red.webp?v=2' }
+      { name: { ru: 'Чёрный', uz: 'Qora' },  hex: '#141414', img: 'assets/img/js8/c-black.webp?v=3', sprite: 'assets/img/js8/360-black.webp?v=2' },
+      { name: { ru: 'Белый', uz: 'Oq' },     hex: '#f2f2f2', img: 'assets/img/js8/c-white.webp?v=3', sprite: 'assets/img/js8/360-white.webp?v=2' },
+      { name: { ru: 'Красный', uz: 'Qizil' }, hex: '#a3141d', img: 'assets/img/js8/c-red.webp?v=3',   sprite: 'assets/img/js8/360-red.webp?v=2' }
     ],
 
     /* --- ФОТОГРАФИИ ---
@@ -205,7 +205,7 @@ window.MODELS = [
        img — фото автомобиля без фона (WebP с прозрачностью), hex — цвет кружка.
        Чтобы добавить цвет — добавьте строку с новым фото. */
     colors: [
-      { name: { ru: 'Чёрный', uz: 'Qora' }, hex: '#16181a', img: 'assets/img/t8/c-black.webp?v=2' }
+      { name: { ru: 'Чёрный', uz: 'Qora' }, hex: '#16181a', img: 'assets/img/t8/c-black.webp?v=3' }
     ],
 
     hero: { src: 'assets/img/t8/a1.webp?v=2', srcMobile: 'assets/img/t8/a1-m.webp?v=2', pos: '55% 55%' },
@@ -271,7 +271,7 @@ window.MODELS = [
     ],
 
     colors: [
-      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/m4/c-white.webp?v=2' }
+      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/m4/c-white.webp?v=3' }
     ],
 
     hero: { src: 'assets/img/m4/a1.webp?v=2', srcMobile: 'assets/img/m4/a1-m.webp?v=2', pos: '50% 60%' },
@@ -337,7 +337,7 @@ window.MODELS = [
     ],
 
     colors: [
-      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/m3/c-white.webp?v=2' }
+      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/m3/c-white.webp?v=3' }
     ],
 
     hero: { src: 'assets/img/m3/a1.webp?v=2', srcMobile: 'assets/img/m3/a1-m.webp?v=2', pos: '55% 60%' },
