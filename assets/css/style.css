@@ -709,3 +709,79 @@ dialog::backdrop { background: rgba(2, 8, 10, .7); -webkit-backdrop-filter: blur
 .faq__item p { margin: 0; padding: 0 22px 22px; color: var(--muted); line-height: 1.6; }
 .region { background: var(--bg-2); }
 @media (min-width: 900px) { .region__grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ==========================================================================
+   20. СВЕТЛАЯ ТЕМА
+   Основной фон страницы — светлый. Тёмными остаются: первый экран (фото),
+   меню на телефоне, блок цены, подвал, окно просмотра фото.
+   Чтобы вернуть тёмный сайт — удалите этот раздел целиком.
+   ========================================================================== */
+:root {
+  --bg: #F3F6F8;
+  --bg-2: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-2: #EAF1F5;
+  --line: rgba(0, 54, 77, .12);
+  --line-strong: rgba(0, 54, 77, .22);
+  --text: #12212A;
+  --muted: #5A6E78;
+  --accent-2: #0088AE;
+  --danger: #D64545;
+  --shadow: 0 24px 50px -24px rgba(0, 45, 64, .28);
+}
+/* тёмные зоны: возвращаем тёмную палитру */
+.hero, .price-box, .footer, .lightbox, .preloader, .header:not(.is-scrolled), .header:has(.nav.is-open) {
+  --bg: #0B1114; --bg-2: #101A1F; --surface: #14222A; --surface-2: #1A2C35;
+  --line: rgba(255,255,255,.1); --line-strong: rgba(255,255,255,.2);
+  --text: #F2F6F8; --muted: #9DB1BA; --accent-2: #33C1E6;
+  color: var(--text);
+}
+.footer { background: #0B1A21; }
+@media (max-width: 1023px) {
+  .nav { --text: #F2F6F8; --muted: #9DB1BA; --line: rgba(255,255,255,.1); --line-strong: rgba(255,255,255,.2); --accent-2: #33C1E6; color: var(--text); }
+}
+
+/* шапка после прокрутки — белая */
+.header.is-scrolled:not(:has(.nav.is-open)) { background: rgba(255,255,255,.9); box-shadow: 0 1px 0 var(--line), 0 10px 30px -20px rgba(0,45,64,.35); color: var(--text); }
+.header.is-scrolled:not(:has(.nav.is-open)) .brand { color: var(--blue-deep); }
+.header.is-scrolled:not(:has(.nav.is-open)) .brand__aster { filter: brightness(0) saturate(100%) invert(19%) sepia(64%) saturate(1550%) hue-rotate(170deg) brightness(92%); }
+.header.is-scrolled:not(:has(.nav.is-open)) .lang { background: var(--surface-2); }
+.header.is-scrolled:not(:has(.nav.is-open)) .lang__btn.is-active { background: var(--blue-deep); color: #fff; }
+.header.is-scrolled:not(:has(.nav.is-open)) .burger { background: var(--surface-2); }
+.header.is-scrolled:not(:has(.nav.is-open)) .burger span { background: var(--text); }
+@media (min-width: 1024px) {
+  .header.is-scrolled .nav__list a { color: #12212A; }
+  .header.is-scrolled .nav__list a:hover, .header.is-scrolled .nav__list a.is-active { color: #0088AE; }
+}
+
+/* карточки, блоки, формы */
+.model-card { box-shadow: inset 0 0 0 1px var(--line), 0 18px 40px -28px rgba(0,45,64,.35); }
+.model-card__img { background: #E7EEF2; }
+.model-card__price b, .price-table .pt-special, .calc__label b { color: var(--text); }
+.features li { background: var(--surface); }
+.specs summary:hover, .gallery-nav button { background: var(--surface-2); }
+.why__item, .faq__item { box-shadow: inset 0 0 0 1px var(--line), 0 14px 34px -26px rgba(0,45,64,.3); }
+.counter b { background: linear-gradient(180deg, var(--blue-mid), var(--blue-deep)); -webkit-background-clip: text; background-clip: text; }
+.lead-section__bg img { opacity: .5; }
+.lead-section__bg::after { background: linear-gradient(180deg, var(--bg) 0%, rgba(243,246,248,.78) 30%, rgba(243,246,248,.9) 100%); }
+.lead-card { background: rgba(255,255,255,.92); }
+.segmented { background: var(--surface-2); }
+.segmented input:checked + span { background: var(--blue-deep); color: #fff; }
+.field__input { background: #F5F8FA; }
+.field__input:focus { background: #fff; }
+.lead-form__error { background: rgba(214,69,69,.1); color: #B42318; }
+.contacts__link { border-bottom-color: rgba(0,54,77,.35); }
+.social__link { background: var(--surface); }
+.social__link:hover { color: #fff; }
+.map__poster { filter: grayscale(.2) brightness(.95); }
+.map__overlay { color: var(--text); background: rgba(255,255,255,.55); }
+.to-top { background: #fff; color: var(--text); box-shadow: inset 0 0 0 1px var(--line-strong), 0 10px 24px -12px rgba(0,45,64,.4); }
+.to-top:hover { color: #fff; }
+.modal__close { background: var(--surface-2); }
+.modal__close:hover { color: #fff; }
+.chip:not([aria-pressed="true"]) { color: var(--text); }
+.btn--ghost:not(.hero .btn--ghost):not(.price-box .btn--ghost) { color: var(--text); }
+dialog::backdrop { background: rgba(10, 30, 40, .55); }
+/* меню на телефоне, открытое после прокрутки, должно закрывать весь экран
+   (размытие фона у шапки ограничивало меню её высотой) */
+.header:has(.nav.is-open) { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; box-shadow: none; transform: none; }
