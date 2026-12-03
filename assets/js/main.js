@@ -27,6 +27,19 @@
   function fmt(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function store(key, val) { try { if (val === undefined) return localStorage.getItem(key); localStorage.setItem(key, val); } catch (e) { return null; } }
   function sstore(key, val) { try { if (val === undefined) return sessionStorage.getItem(key); sessionStorage.setItem(key, val); } catch (e) { return null; } }
+  /** Событие в Google Tag Manager (dataLayer) */
+  function track(event, data) {
+    try { window.dataLayer = window.dataLayer || []; var o = { event: event, page_lang: lang }; for (var k in (data || {})) o[k] = data[k]; window.dataLayer.push(o); } catch (e) { /* */ }
+  }
+  // Клики по телефону, прайс-листу, Instagram и Telegram → события в GTM
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) track('phone_click', { link_url: href });
+    else if (a.classList.contains('js-pricelist')) track('pricelist_download', { car_model: a.getAttribute('data-model') || '' });
+    else if (/instagram\.com/.test(href)) track('instagram_click', { link_url: href });
+    else if (/t\.me\//.test(href)) track('telegram_click', { link_url: href });
+  }, true);
   function getModel(id) { for (var i = 0; i < MODELS.length; i++) if (MODELS[i].id === id) return MODELS[i]; return MODELS[0]; }
 
   // Текущий язык: ?lang=uz в адресе → сохранённый выбор → русский
@@ -584,7 +597,8 @@
       form._startedAt = Date.now();
       var modal = form.closest('dialog'); if (modal) closeDialog(modal, true);
       setTimeout(function () { openDialog($('#successModal')); }, modal ? 320 : 0);
-      // Цели для аналитики (если подключите Google Analytics / Яндекс.Метрику)
+      // Цели для аналитики: событие «lead» в Google Tag Manager (+ GA / Метрика, если подключены)
+      track('lead', { car_model: m ? m.apiModel : modelId, lead_type: type });
       try { if (window.gtag) window.gtag('event', 'generate_lead', { model: m ? m.apiModel : '', type: type }); } catch (er) { /* */ }
       try { if (window.ym && window.YM_ID) window.ym(window.YM_ID, 'reachGoal', 'lead'); } catch (er) { /* */ }
     }).catch(function () {
