@@ -727,3 +727,10 @@ window.MODELS = [
     ]
   }
 ];
+
+/* Порядок вывода моделей — по классу, внутри класса по цене:
+   легковые (JS8, RF8) → пикапы (T8, T9) → пассажирские (M3, M4, Sunray) → фургоны (M3 VAN, Sunray VAN) */
+(function () {
+  var ORDER = ['js8', 'rf8', 't8', 't9', 'm3', 'm4', 'sunray', 'm3van', 'sunrayvan'];
+  window.MODELS.sort(function (a, b) { return ORDER.indexOf(a.id) - ORDER.indexOf(b.id); });
+})();
