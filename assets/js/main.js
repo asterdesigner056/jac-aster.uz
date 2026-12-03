@@ -103,6 +103,7 @@
     $$('.js-phone-link').forEach(function (a) { a.href = 'tel:' + SITE.phone; });
     $$('.js-phone-text').forEach(function (el) { el.textContent = SITE.phoneDisplay; });
     $$('.js-address').forEach(function (el) { el.textContent = tx(SITE.address); });
+    $$('.js-address-full').forEach(function (el) { el.textContent = tx(SITE.addressFull || SITE.address); });
     $$('.js-hours').forEach(function (el) { el.textContent = tx(SITE.hours); });
     $$('.js-instagram').forEach(function (a) { a.href = SITE.instagram; });
     $$('.js-telegram').forEach(function (a) { a.href = SITE.telegram; });

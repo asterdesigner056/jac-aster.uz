@@ -28,6 +28,11 @@ window.SITE = {
     ru: 'г. Самарканд, массив Чопон Ота, 50A',
     uz: 'Samarqand sh., Chopon Ota massivi, 50A'
   },
+  /* Полный адрес — для подвала сайта */
+  addressFull: {
+    ru: 'Узбекистан, Самаркандская область, г.\u00a0Самарканд, массив Чопон\u00a0Ота,\u00a050A',
+    uz: 'Oʻzbekiston, Samarqand viloyati, Samarqand\u00a0sh., Chopon Ota massivi,\u00a050A'
+  },
 
   // ⚠️ ПРОВЕРЬТЕ часы работы — указаны примерные
   hours: {
