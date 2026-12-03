@@ -74,7 +74,7 @@
 
     // SEO-метатеги
     var pre = PAGE === 'home' ? 'meta' : 'page.' + PAGE;
-    doc.title = t(pre + '.title');
+    doc.title = 'jac-aster.uz';  // во вкладке браузера всегда только адрес сайта
     var md = $('meta[name="description"]'); if (md) md.content = t(pre + '.description');
     var ol = $('meta[property="og:locale"]'); if (ol) ol.content = lang === 'uz' ? 'uz_UZ' : 'ru_RU';
 
