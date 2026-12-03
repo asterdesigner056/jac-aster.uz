@@ -91,7 +91,7 @@ window.I18N = {
     /* --- Первый экран --- */
     /* Заголовок первого экрана */
     'hero.title': 'Автомобили JAC в Самарканде',
-    'hero.sub': 'ASTER — официальный дилер JAC, Чупон‑Ота',
+    'hero.sub': 'ASTER — официальный дилер JAC',
     'hero.seo': 'Купить JAC (Жак) в Самарканде — официальный дилер JAC Motors ASTER.',
     'hero.alt': 'Модельный ряд JAC: JS8, T8, M4 и M3 на закате',
     'hero.from': 'от',
@@ -349,7 +349,7 @@ window.I18N = {
     'dealer.badge': 'Rasmiy diler',
 
     'hero.title': 'Samarqandda JAC avtomobillari',
-    'hero.sub': 'ASTER — JAC rasmiy dileri, Choʻpon ota',
+    'hero.sub': 'ASTER — JAC rasmiy dileri',
     'hero.seo': 'Samarqandda JAC sotib olish — JAC Motors rasmiy dileri ASTER.',
     'hero.alt': 'JAC model qatori: JS8, T8, M4 va M3 quyosh botishida',
     'hero.from': 'dan',
