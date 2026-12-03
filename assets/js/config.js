@@ -349,5 +349,381 @@ window.MODELS = [
       { src: 'assets/img/m3/i1.webp?v=2', thumb: 'assets/img/m3/i1-800.webp?v=2', alt: { ru: 'Место водителя JAC M3', uz: 'JAC M3 haydovchi oʻrni' } },
       { src: 'assets/img/m3/i2.webp?v=2', thumb: 'assets/img/m3/i2-800.webp?v=2', alt: { ru: 'Пассажирский салон JAC M3', uz: 'JAC M3 yoʻlovchi saloni' } }
     ]
+  },
+
+  {
+    id: 't9',
+    name: 'JAC T9',
+    apiModel: 'T9',
+    bodyType: { ru: 'Пикап 4×4', uz: 'Pikap 4×4' },
+    slogan:   { ru: 'Покоряет любые дороги', uz: 'Har qanday yoʻlni zabt etadi' },
+
+    trims: [
+      {
+        name: 'Luxury 4×4',
+        retail: null,
+        special: 419265000,  // цена при прямой покупке (прайс-лист JAC)
+        note: { ru: '5 мест · 2.0T 231 л.с. · 8АКПП · полный привод', uz: '5 oʻrindiq · 2.0T 231 o.k. · 8AT · toʻliq yuritma' }
+      }
+    ],
+
+    // Цифры-акценты под заголовком модели (анимируются при прокрутке)
+    stats: [
+      { value: 231, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 8,   unit: { ru: 'АКПП', uz: 'AT' },   label: { ru: 'ступеней', uz: 'pogʻona' } },
+      { value: 210, unit: { ru: 'мм', uz: 'mm' },     label: { ru: 'клиренс', uz: 'yoʻl tirqishi' } },
+      { value: 4,   unit: { ru: '×4', uz: '×4' },     label: { ru: 'полный привод', uz: 'toʻliq yuritma' }, prefix: '' }
+    ],
+
+    // Ключевое оснащение (иконки ставятся автоматически по порядку)
+    features: [
+      { ru: 'Мультимедиа 10,4″ с Apple CarPlay и Android Auto', uz: 'Apple CarPlay va Android Auto bilan 10,4″ multimedia' },
+      { ru: 'Полный привод 4×4 и клиренс 210 мм', uz: '4×4 toʻliq yuritma va 210 mm yoʻl tirqishi' },
+      { ru: 'Грузовая платформа 1520×1590×470 мм', uz: '1520×1590×470 mm yuk platformasi' },
+      { ru: 'Bluetooth и аудиосистема с 6 динамиками', uz: 'Bluetooth va 6 karnayli audiotizim' },
+      { ru: 'Шины 265/60 R18', uz: '265/60 R18 shinalar' },
+      { ru: '8-ступенчатая автоматическая коробка', uz: '8 pogʻonali avtomat uzatmalar qutisi' }
+    ],
+
+    // Характеристики (таблица). Можно добавлять/удалять строки.
+    specs: [
+      { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
+        [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин, турбо', uz: '2.0 l, benzin, turbo' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '231 л.с.', uz: '231 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '8-ступенчатая АКПП', uz: '8 pogʻonali avtomat' }],
+        [{ ru: 'Привод', uz: 'Yuritma' }, { ru: 'Полный 4×4', uz: 'Toʻliq 4×4' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '76 л', uz: '76 l' }]
+      ]},
+      { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
+        [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Пикап, двойная кабина', uz: 'Pikap, ikki qatorli kabina' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '5', uz: '5' }],
+        [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5330 × 1965 × 1920 мм', uz: '5330 × 1965 × 1920 mm' }],
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3110 мм', uz: '3110 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '210 мм', uz: '210 mm' }],
+        [{ ru: 'Грузовая платформа', uz: 'Yuk platformasi' }, { ru: '1520 × 1590 × 470 мм', uz: '1520 × 1590 × 470 mm' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '265/60 R18', uz: '265/60 R18' }]
+      ]},
+      { group: { ru: 'Мультимедиа', uz: 'Multimedia' }, rows: [
+        [{ ru: 'Экран', uz: 'Ekran' }, { ru: '10,4″ сенсорный', uz: '10,4″ sensorli' }],
+        [{ ru: 'Смартфон', uz: 'Smartfon' }, { ru: 'Apple CarPlay, Android Auto', uz: 'Apple CarPlay, Android Auto' }],
+        [{ ru: 'Аудио', uz: 'Audio' }, { ru: 'Bluetooth, 6 динамиков', uz: 'Bluetooth, 6 ta karnay' }]
+      ]}
+    ],
+
+    /* --- ЦВЕТА ---
+       img — фото автомобиля без фона (PNG/WebP с прозрачностью), hex — цвет кружка */
+    colors: [
+      { name: { ru: 'Белый глянец', uz: 'Oq yaltiroq' },          hex: '#f3f4f4', img: 'assets/img/t9/c-white.webp?v=2' },
+      { name: { ru: 'Серая платина', uz: 'Kulrang platina' },     hex: '#5b5f62', img: 'assets/img/t9/c-grey.webp?v=2' },
+      { name: { ru: 'Синий сапфир', uz: 'Safir koʻk' },           hex: '#21408c', img: 'assets/img/t9/c-blue.webp?v=2' },
+      { name: { ru: 'Серебристый фантом', uz: 'Kumushrang fantom' }, hex: '#b9bdc1', img: 'assets/img/t9/c-silver.webp?v=2' },
+      { name: { ru: 'Чёрный жемчуг', uz: 'Qora marvarid' },       hex: '#17191b', img: 'assets/img/t9/c-black.webp?v=2' },
+      { name: { ru: 'Рубиновый красный', uz: 'Yoqut qizil' },     hex: '#c42a1c', img: 'assets/img/t9/c-red.webp?v=2' }
+    ],
+
+    /* --- ФОТОГРАФИИ ---
+       hero — главное фото (слайдер). src — большое, srcMobile — для телефонов */
+    hero: { src: 'assets/img/t9/a1.webp?v=2', srcMobile: 'assets/img/t9/a1-m.webp?v=2', pos: '38% 55%' },
+    // Фото в карточке «Модельный ряд». cardPos — какую часть фото показывать (X% Y%)
+    card: 'assets/img/t9/a3.webp?v=2', cardPos: '50% 55%',
+    gallery: [
+      { src: 'assets/img/t9/a1.webp?v=2', thumb: 'assets/img/t9/a1-800.webp?v=2', alt: { ru: 'JAC T9 в горах', uz: 'Togʻlardagi JAC T9' } },
+      { src: 'assets/img/t9/a2.webp?v=2', thumb: 'assets/img/t9/a2-800.webp?v=2', alt: { ru: 'JAC T9 в прыжке на дюнах', uz: 'Qum barxanlarida sakrayotgan JAC T9' } },
+      { src: 'assets/img/t9/a3.webp?v=2', thumb: 'assets/img/t9/a3-800.webp?v=2', alt: { ru: 'JAC T9 преодолевает горную реку', uz: 'JAC T9 togʻ daryosidan oʻtmoqda' } },
+      { src: 'assets/img/t9/a4.webp?v=2', thumb: 'assets/img/t9/a4-800.webp?v=2', alt: { ru: 'JAC T9 на дороге в степи на закате', uz: 'Quyosh botishida dashtdagi JAC T9' } },
+      { src: 'assets/img/t9/interior.webp?v=2', thumb: 'assets/img/t9/interior-800.webp?v=2', alt: { ru: 'Салон JAC T9', uz: 'JAC T9 saloni' } }
+    ]
+  },
+
+  {
+    id: 'rf8',
+    name: 'JAC RF8',
+    apiModel: 'RF8',
+    bodyType: { ru: 'Минивэн · 7 мест', uz: 'Miniven · 7 oʻrindiq' },
+    slogan:   { ru: 'Бизнес-класс для всей семьи', uz: 'Butun oila uchun biznes-klass' },
+
+    trims: [
+      {
+        name: 'Flagship',
+        retail: null,
+        special: 444675000,  // цена при прямой покупке (прайс-лист JAC)
+        note: { ru: '7 мест · 2.0T 253 л.с. · 8АКПП · ADAS L2', uz: '7 oʻrindiq · 2.0T 253 o.k. · 8AT · ADAS L2' }
+      }
+    ],
+
+    stats: [
+      { value: 253,  unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 7,    unit: { ru: 'мест', uz: 'oʻrin' }, label: { ru: 'в салоне', uz: 'salonda' } },
+      { value: 3100, unit: { ru: 'мм', uz: 'mm' },     label: { ru: 'колёсная база', uz: 'gʻildirak bazasi' } },
+      { value: 12.3, unit: { ru: '″', uz: '″' },       label: { ru: 'два экрана', uz: 'ikki ekran' }, decimals: 1 }
+    ],
+
+    features: [
+      { ru: 'Две электрические сдвижные двери', uz: 'Ikki elektr surilma eshik' },
+      { ru: 'Двойной люк', uz: 'Qoʻsh lyuk' },
+      { ru: 'Приборная панель 12,3″ и сенсорный экран 12,3″', uz: '12,3″ asboblar paneli va 12,3″ sensorli ekran' },
+      { ru: 'Ассистенты ADAS уровня L2, ABS, ESP', uz: 'L2 darajali ADAS yordamchilari, ABS, ESP' },
+      { ru: 'Камера кругового обзора 360°', uz: '360° aylanma koʻrinish kamerasi' },
+      { ru: 'Умные светодиодные фары', uz: 'Aqlli LED faralar' }
+    ],
+
+    specs: [
+      { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
+        [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин, турбо', uz: '2.0 l, benzin, turbo' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '253 л.с.', uz: '253 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '8-ступенчатая АКПП', uz: '8 pogʻonali avtomat' }],
+        [{ ru: 'Привод', uz: 'Yuritma' }, { ru: 'Передний', uz: 'Old' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '65 л', uz: '65 l' }]
+      ]},
+      { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
+        [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Минивэн, 5 дверей', uz: 'Miniven, 5 eshik' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '7', uz: '7' }],
+        [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5215 × 1895 × 1830 мм', uz: '5215 × 1895 × 1830 mm' }],
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3100 мм', uz: '3100 mm' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '225/55 R18', uz: '225/55 R18' }]
+      ]},
+      { group: { ru: 'Безопасность и комфорт', uz: 'Xavfsizlik va qulaylik' }, rows: [
+        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, ESC, ADAS L2', uz: 'ABS, ESC, ADAS L2' }],
+        [{ ru: 'Камера', uz: 'Kamera' }, { ru: 'Круговой обзор 360°', uz: '360° aylanma koʻrinish' }],
+        [{ ru: 'Фары', uz: 'Faralar' }, { ru: 'Умные LED', uz: 'Aqlli LED' }],
+        [{ ru: 'Двери', uz: 'Eshiklar' }, { ru: 'Две электрические сдвижные', uz: 'Ikkita elektr surilma' }],
+        [{ ru: 'Крыша', uz: 'Tom' }, { ru: 'Двойной люк', uz: 'Qoʻsh lyuk' }]
+      ]}
+    ],
+
+    colors: [
+      { name: { ru: 'Чёрный жемчуг', uz: 'Qora marvarid' },     hex: '#16181a', img: 'assets/img/rf8/c-black.webp?v=2' },
+      { name: { ru: 'Белый глянец', uz: 'Oq yaltiroq' },        hex: '#f3f4f4', img: 'assets/img/rf8/c-white.webp?v=2' },
+      { name: { ru: 'Светло-серый', uz: 'Och kulrang' },        hex: '#d9dad8', img: 'assets/img/rf8/c-lightgrey.webp?v=2' },
+      { name: { ru: 'Серая платина', uz: 'Kulrang platina' },   hex: '#a3a6a6', img: 'assets/img/rf8/c-platinum.webp?v=2' },
+      { name: { ru: 'Чернильно-синий', uz: 'Siyohrang koʻk' },  hex: '#1c2a4b', img: 'assets/img/rf8/c-blue.webp?v=2' }
+    ],
+
+    hero: { src: 'assets/img/rf8/a1.webp?v=2', srcMobile: 'assets/img/rf8/a1-m.webp?v=2', pos: '45% 60%' },
+    card: 'assets/img/rf8/a2.webp?v=2', cardPos: '40% 65%',
+    gallery: [
+      { src: 'assets/img/rf8/a1.webp?v=2', thumb: 'assets/img/rf8/a1-800.webp?v=2', alt: { ru: 'JAC RF8 на ночном проспекте', uz: 'Tungi shohkoʻchadagi JAC RF8' } },
+      { src: 'assets/img/rf8/a2.webp?v=2', thumb: 'assets/img/rf8/a2-800.webp?v=2', alt: { ru: 'JAC RF8 у входа в отель', uz: 'Mehmonxona kirishidagi JAC RF8' } },
+      { src: 'assets/img/rf8/a3.webp?v=2', thumb: 'assets/img/rf8/a3-800.webp?v=2', alt: { ru: 'Водитель открывает дверь JAC RF8 бизнесмену', uz: 'Haydovchi JAC RF8 eshigini ochmoqda' } },
+      { src: 'assets/img/rf8/a4.webp?v=2', thumb: 'assets/img/rf8/a4-800.webp?v=2', alt: { ru: 'JAC RF8 на трассе', uz: 'Trassadagi JAC RF8' } },
+      { src: 'assets/img/rf8/seats.webp?v=2', thumb: 'assets/img/rf8/seats-800.webp?v=2', alt: { ru: 'Кресла второго ряда JAC RF8', uz: 'JAC RF8 ikkinchi qator kreslolari' } },
+      { src: 'assets/img/rf8/interior.webp?v=2', thumb: 'assets/img/rf8/interior-800.webp?v=2', alt: { ru: 'Место водителя JAC RF8', uz: 'JAC RF8 haydovchi oʻrni' } },
+      { src: 'assets/img/rf8/kids.webp?v=2', thumb: 'assets/img/rf8/kids-800.webp?v=2', alt: { ru: 'Просторный салон JAC RF8', uz: 'JAC RF8 keng saloni' } }
+    ]
+  },
+
+  {
+    id: 'sunray',
+    name: 'JAC Sunray',
+    apiModel: 'Sunray',
+    bodyType: { ru: 'Микроавтобус · 16 мест', uz: 'Mikroavtobus · 16 oʻrindiq' },
+    slogan:   { ru: 'Больше мест — больше возможностей', uz: 'Koʻproq oʻrin — koʻproq imkoniyat' },
+
+    trims: [
+      {
+        name: '16 мест',
+        retail: null,
+        special: 450100000,  // цена при прямой покупке (декабрь 2026)
+        note: { ru: '16 мест · 2.0 Turbo 188 л.с. · 6МКПП', uz: '16 oʻrindiq · 2.0 Turbo 188 o.k. · 6MT' }
+      }
+    ],
+
+    stats: [
+      { value: 16, unit: { ru: 'мест', uz: 'oʻrin' }, label: { ru: 'в салоне', uz: 'salonda' } },
+      { value: 188, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 3570, unit: { ru: 'мм', uz: 'mm' }, label: { ru: 'колёсная база', uz: 'gʻildirak bazasi' } },
+      { value: 8.5, unit: { ru: 'л', uz: 'l' }, label: { ru: 'расход до, на 100 км', uz: '100 km ga sarf, gacha' }, decimals: 1 }
+    ],
+
+    features: [
+      { ru: '16 пассажирских мест', uz: '16 ta yoʻlovchi oʻrni' },
+      { ru: 'Кондиционер для водителя и салона', uz: 'Haydovchi va salon uchun konditsioner' },
+      { ru: 'Сенсорный дисплей 9″ (Android)', uz: '9″ sensorli displey (Android)' },
+      { ru: 'Камера заднего вида и парктроники', uz: 'Orqa koʻrinish kamerasi va parktroniklar' },
+      { ru: 'ABS + EBD, подушки безопасности', uz: 'ABS + EBD, xavfsizlik yostiqlari' },
+      { ru: 'Высокая крыша: стоя в полный рост', uz: 'Baland tom: tik turib yurish mumkin' }
+    ],
+
+    specs: [
+      { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
+        [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин, турбо', uz: '2.0 l, benzin, turbo' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '188 л.с.', uz: '188 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '6-ступенчатая механика', uz: '6 pogʻonali mexanika' }],
+        [{ ru: 'Экологический класс', uz: 'Ekologik standart' }, { ru: 'Euro 5', uz: 'Euro 5' }],
+        [{ ru: 'Расход топлива', uz: 'Yoqilgʻi sarfi' }, { ru: 'до 8,5 л/100 км', uz: '8,5 l/100 km gacha' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '80 л', uz: '80 l' }]
+      ]},
+      { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
+        [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Микроавтобус, высокая крыша', uz: 'Mikroavtobus, baland tom' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '16', uz: '16' }],
+        [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5990 × 2098 × 2645 мм', uz: '5990 × 2098 × 2645 mm' }],
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3570 мм', uz: '3570 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '160 мм', uz: '160 mm' }],
+        [{ ru: 'Снаряженная / полная масса', uz: 'Jihozlangan / toʻliq massa' }, { ru: '2800 / 4000 кг', uz: '2800 / 4000 kg' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '215/75 R16C', uz: '215/75 R16C' }]
+      ]},
+      { group: { ru: 'Комфорт и безопасность', uz: 'Qulaylik va xavfsizlik' }, rows: [
+        [{ ru: 'Тормоза', uz: 'Tormozlar' }, { ru: 'Дисковые / дисковые', uz: 'Diskli / diskli' }],
+        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, EBD, датчики давления в шинах', uz: 'ABS, EBD, shinalardagi bosim datchiklari' }],
+        [{ ru: 'Климат', uz: 'Iqlim' }, { ru: 'Кондиционер передний и для салона', uz: 'Old va salon konditsioneri' }],
+        [{ ru: 'Мультимедиа', uz: 'Multimedia' }, { ru: 'Сенсорный дисплей 9″, 4 динамика, USB', uz: '9″ sensorli displey, 4 dinamik, USB' }]
+      ]}
+    ],
+
+    colors: [
+      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/sunray/c-white.webp' }
+    ],
+
+    hero: { src: 'assets/img/sunray/a1.webp', srcMobile: 'assets/img/sunray/a1-m.webp', pos: '65% 55%' },
+    card: 'assets/img/sunray/a1.webp', cardPos: '50% 60%',
+    gallery: [
+      { src: 'assets/img/sunray/a1.webp', thumb: 'assets/img/sunray/a1-800.webp', alt: { ru: 'JAC Sunray на площади Регистан', uz: 'Registon maydonidagi JAC Sunray' } },
+      { src: 'assets/img/sunray/a2.webp', thumb: 'assets/img/sunray/a2-800.webp', alt: { ru: 'JAC Sunray сбоку', uz: 'JAC Sunray yon tomondan' } },
+      { src: 'assets/img/sunray/i1.webp', thumb: 'assets/img/sunray/i1-800.webp', alt: { ru: 'Место водителя JAC Sunray', uz: 'JAC Sunray haydovchi oʻrni' } }
+    ]
+  },
+
+  {
+    id: 'sunrayvan',
+    name: 'JAC Sunray VAN',
+    apiModel: 'Sunray VAN',
+    bodyType: { ru: 'Цельнометаллический фургон', uz: 'Butun metall furgon' },
+    slogan:   { ru: 'Грузовой отсек 3,5 метра', uz: '3,5 metrli yuk boʻlimi' },
+
+    trims: [
+      {
+        name: 'Van',
+        retail: null,
+        special: 414400000,  // цена при прямой покупке (декабрь 2026)
+        note: { ru: '3 места · 2.0 Turbo 188 л.с. · 6МКПП · отсек 3500×1830×1850 мм', uz: '3 oʻrin · 2.0 Turbo 188 o.k. · 6MT · boʻlim 3500×1830×1850 mm' }
+      }
+    ],
+
+    stats: [
+      { value: 3500, unit: { ru: 'мм', uz: 'mm' }, label: { ru: 'длина грузового отсека', uz: 'yuk boʻlimi uzunligi' } },
+      { value: 188, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 835, unit: { ru: 'кг', uz: 'kg' }, label: { ru: 'грузоподъёмность', uz: 'yuk koʻtarish' } },
+      { value: 6, unit: { ru: 'МКПП', uz: 'MT' }, label: { ru: 'ступеней', uz: 'pogʻona' } }
+    ],
+
+    features: [
+      { ru: 'Грузовой отсек 3500 × 1830 × 1850 мм', uz: '3500 × 1830 × 1850 mm yuk boʻlimi' },
+      { ru: 'Высокая крыша и сдвижная боковая дверь', uz: 'Baland tom va surilma yon eshik' },
+      { ru: 'Распашные задние двери', uz: 'Ochiladigan orqa eshiklar' },
+      { ru: 'Турбомотор 2.0 л, 188 л.с.', uz: '2.0 l turbodvigatel, 188 o.k.' },
+      { ru: 'ABS + EBD, подушки безопасности', uz: 'ABS + EBD, xavfsizlik yostiqlari' },
+      { ru: 'Кондиционер, радио, USB', uz: 'Konditsioner, radio, USB' }
+    ],
+
+    specs: [
+      { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
+        [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '2.0 л, бензин, турбо', uz: '2.0 l, benzin, turbo' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '188 л.с.', uz: '188 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '6-ступенчатая механика', uz: '6 pogʻonali mexanika' }],
+        [{ ru: 'Экологический класс', uz: 'Ekologik standart' }, { ru: 'Euro 5', uz: 'Euro 5' }],
+        [{ ru: 'Расход топлива', uz: 'Yoqilgʻi sarfi' }, { ru: 'до 8,5 л/100 км', uz: '8,5 l/100 km gacha' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '80 л', uz: '80 l' }]
+      ]},
+      { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
+        [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Цельнометаллический фургон', uz: 'Butun metall furgon' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '3', uz: '3' }],
+        [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5990 × 2098 × 2645 мм', uz: '5990 × 2098 × 2645 mm' }],
+        [{ ru: 'Грузовой отсек (Д × Ш × В)', uz: 'Yuk boʻlimi (U × E × B)' }, { ru: '3500 × 1830 × 1850 мм', uz: '3500 × 1830 × 1850 mm' }],
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3570 мм', uz: '3570 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '160 мм', uz: '160 mm' }],
+        [{ ru: 'Снаряженная / полная масса', uz: 'Jihozlangan / toʻliq massa' }, { ru: '2655 / 3490 кг', uz: '2655 / 3490 kg' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '195/75 R16', uz: '195/75 R16' }]
+      ]},
+      { group: { ru: 'Комфорт и безопасность', uz: 'Qulaylik va xavfsizlik' }, rows: [
+        [{ ru: 'Тормоза', uz: 'Tormozlar' }, { ru: 'Дисковые / барабанные', uz: 'Diskli / barabanli' }],
+        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, EBD, датчики давления в шинах', uz: 'ABS, EBD, shinalardagi bosim datchiklari' }],
+        [{ ru: 'Климат', uz: 'Iqlim' }, { ru: 'Передний кондиционер', uz: 'Old konditsioner' }],
+        [{ ru: 'Мультимедиа', uz: 'Multimedia' }, { ru: 'Радио, 4 динамика, USB', uz: 'Radio, 4 dinamik, USB' }]
+      ]}
+    ],
+
+    colors: [
+      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/sunrayvan/c-white.webp' }
+    ],
+
+    hero: { src: 'assets/img/sunrayvan/a1.webp', srcMobile: 'assets/img/sunrayvan/a1-m.webp', pos: '65% 55%' },
+    card: 'assets/img/sunrayvan/a1.webp', cardPos: '50% 60%',
+    gallery: [
+      { src: 'assets/img/sunrayvan/a1.webp', thumb: 'assets/img/sunrayvan/a1-800.webp', alt: { ru: 'JAC Sunray VAN на складе', uz: 'Ombordagi JAC Sunray VAN' } },
+      { src: 'assets/img/sunrayvan/a2.webp', thumb: 'assets/img/sunrayvan/a2-800.webp', alt: { ru: 'Грузовой отсек JAC Sunray VAN', uz: 'JAC Sunray VAN yuk boʻlimi' } },
+      { src: 'assets/img/sunrayvan/i1.webp', thumb: 'assets/img/sunrayvan/i1-800.webp', alt: { ru: 'Кабина JAC Sunray VAN', uz: 'JAC Sunray VAN kabinasi' } }
+    ]
+  },
+
+  {
+    id: 'm3van',
+    name: 'JAC M3 VAN',
+    apiModel: 'M3 VAN',
+    bodyType: { ru: 'Фургон · 2 места', uz: 'Furgon · 2 oʻrin' },
+    slogan:   { ru: 'Компактный фургон для города', uz: 'Shahar uchun ixcham furgon' },
+
+    trims: [
+      {
+        name: 'Van',
+        retail: null,
+        special: 229900000,  // цена при прямой покупке (декабрь 2026)
+        note: { ru: '2 места · 1.8 бензин 134 л.с. · 5МКПП · отсек 2600×1530×1295 мм', uz: '2 oʻrin · 1.8 benzin 134 o.k. · 5MT · boʻlim 2600×1530×1295 mm' }
+      }
+    ],
+
+    stats: [
+      { value: 2600, unit: { ru: 'мм', uz: 'mm' }, label: { ru: 'длина грузового отсека', uz: 'yuk boʻlimi uzunligi' } },
+      { value: 134, unit: { ru: 'л.с.', uz: 'o.k.' }, label: { ru: 'мощность', uz: 'quvvat' } },
+      { value: 1000, unit: { ru: 'кг', uz: 'kg' }, label: { ru: 'грузоподъёмность', uz: 'yuk koʻtarish' } },
+      { value: 8.5, unit: { ru: 'л', uz: 'l' }, label: { ru: 'расход до, на 100 км', uz: '100 km ga sarf, gacha' }, decimals: 1 }
+    ],
+
+    features: [
+      { ru: 'Грузовой отсек 2600 × 1530 × 1295 мм', uz: '2600 × 1530 × 1295 mm yuk boʻlimi' },
+      { ru: 'Сдвижная боковая дверь', uz: 'Surilma yon eshik' },
+      { ru: 'Экономичный мотор 1.8 л, расход до 8,5 л', uz: 'Tejamkor 1.8 l dvigatel, 8,5 l gacha sarf' },
+      { ru: 'Электроусилитель руля', uz: 'Elektr rul kuchaytirgichi' },
+      { ru: 'ABS + EBD, задние парктроники', uz: 'ABS + EBD, orqa parktroniklar' },
+      { ru: 'Кондиционер и радио', uz: 'Konditsioner va radio' }
+    ],
+
+    specs: [
+      { group: { ru: 'Двигатель и трансмиссия', uz: 'Dvigatel va transmissiya' }, rows: [
+        [{ ru: 'Двигатель', uz: 'Dvigatel' }, { ru: '1.8 л, бензин', uz: '1.8 l, benzin' }],
+        [{ ru: 'Мощность', uz: 'Quvvat' }, { ru: '134 л.с.', uz: '134 o.k.' }],
+        [{ ru: 'Коробка передач', uz: 'Uzatmalar qutisi' }, { ru: '5-ступенчатая механика', uz: '5 pogʻonali mexanika' }],
+        [{ ru: 'Экологический класс', uz: 'Ekologik standart' }, { ru: 'Euro 5', uz: 'Euro 5' }],
+        [{ ru: 'Расход топлива', uz: 'Yoqilgʻi sarfi' }, { ru: 'до 8,5 л/100 км', uz: '8,5 l/100 km gacha' }],
+        [{ ru: 'Топливный бак', uz: 'Yonilgʻi baki' }, { ru: '55 л', uz: '55 l' }]
+      ]},
+      { group: { ru: 'Кузов и габариты', uz: 'Kuzov va oʻlchamlar' }, rows: [
+        [{ ru: 'Тип кузова', uz: 'Kuzov turi' }, { ru: 'Фургон', uz: 'Furgon' }],
+        [{ ru: 'Количество мест', uz: 'Oʻrindiqlar soni' }, { ru: '2', uz: '2' }],
+        [{ ru: 'Д × Ш × В', uz: 'U × E × B' }, { ru: '5115 × 1765 × 1900 мм', uz: '5115 × 1765 × 1900 mm' }],
+        [{ ru: 'Грузовой отсек (Д × Ш × В)', uz: 'Yuk boʻlimi (U × E × B)' }, { ru: '2600 × 1530 × 1295 мм', uz: '2600 × 1530 × 1295 mm' }],
+        [{ ru: 'Колёсная база', uz: 'Gʻildirak bazasi' }, { ru: '3110 мм', uz: '3110 mm' }],
+        [{ ru: 'Дорожный просвет', uz: 'Yoʻl tirqishi' }, { ru: '160 мм', uz: '160 mm' }],
+        [{ ru: 'Снаряженная / полная масса', uz: 'Jihozlangan / toʻliq massa' }, { ru: '1600 / 2600 кг', uz: '1600 / 2600 kg' }],
+        [{ ru: 'Шины', uz: 'Shinalar' }, { ru: '195/70 R15', uz: '195/70 R15' }]
+      ]},
+      { group: { ru: 'Комфорт и безопасность', uz: 'Qulaylik va xavfsizlik' }, rows: [
+        [{ ru: 'Тормоза', uz: 'Tormozlar' }, { ru: 'Дисковые / барабанные', uz: 'Diskli / barabanli' }],
+        [{ ru: 'Системы', uz: 'Tizimlar' }, { ru: 'ABS, EBD, датчики давления в шинах', uz: 'ABS, EBD, shinalardagi bosim datchiklari' }],
+        [{ ru: 'Климат', uz: 'Iqlim' }, { ru: 'Передний кондиционер', uz: 'Old konditsioner' }],
+        [{ ru: 'Мультимедиа', uz: 'Multimedia' }, { ru: 'Радио, 2 динамика', uz: 'Radio, 2 dinamik' }]
+      ]}
+    ],
+
+    colors: [
+      { name: { ru: 'Белый', uz: 'Oq' }, hex: '#f3f4f4', img: 'assets/img/m3van/c-white.webp' }
+    ],
+
+    hero: { src: 'assets/img/m3van/a1.webp', srcMobile: 'assets/img/m3van/a1-m.webp', pos: '65% 55%' },
+    card: 'assets/img/m3van/a1.webp', cardPos: '50% 60%',
+    gallery: [
+      { src: 'assets/img/m3van/a1.webp', thumb: 'assets/img/m3van/a1-800.webp', alt: { ru: 'JAC M3 VAN у склада', uz: 'Ombor yonidagi JAC M3 VAN' } },
+      { src: 'assets/img/m3van/a2.webp', thumb: 'assets/img/m3van/a2-800.webp', alt: { ru: 'JAC M3 VAN сбоку', uz: 'JAC M3 VAN yon tomondan' } },
+      { src: 'assets/img/m3van/i1.webp', thumb: 'assets/img/m3van/i1-800.webp', alt: { ru: 'Кабина JAC M3 VAN', uz: 'JAC M3 VAN kabinasi' } }
+    ]
   }
 ];
