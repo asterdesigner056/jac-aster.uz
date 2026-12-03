@@ -238,7 +238,11 @@ window.I18N = {
     'why.4.t': 'Дилер рядом',
     'why.4.d': 'Шоурум, тест-драйв, оформление и обслуживание — всё в одном месте в Самарканде.',
     'why.years': 'лет истории бренда JAC',
-    'why.models': 'модели в шоуруме',
+    'why.models': 'моделей в линейке JAC',
+    'why.1.v': '4×4', 'why.1.n': 'полный привод у пикапов T8 и T9',
+    'why.2.v': '360°', 'why.2.n': 'камера кругового обзора',
+    'why.3.v': 'от 226 млн', 'why.3.n': 'сум — стартовая цена линейки',
+    'why.4.v': '7/7', 'why.4.n': 'без выходных, с 9:00 до 20:00',
     'why.minutes': 'минут — ответ на заявку',
 
     /* --- Контакты --- */
@@ -484,7 +488,11 @@ window.I18N = {
     'why.4.t': 'Diler yoningizda',
     'why.4.d': 'Shourum, test-drayv, rasmiylashtirish va servis — Samarqandda hammasi bir joyda.',
     'why.years': 'yillik JAC brendi tarixi',
-    'why.models': 'model shourumda',
+    'why.models': 'ta model JAC qatorida',
+    'why.1.v': '4×4', 'why.1.n': 'T8 va T9 pikaplarida toʻliq privod',
+    'why.2.v': '360°', 'why.2.n': 'aylanma koʻrinish kamerasi',
+    'why.3.v': '226 mln dan', 'why.3.n': 'soʻm — qatordagi boshlangʻich narx',
+    'why.4.v': '7/7', 'why.4.n': 'dam olish kunlarisiz, 9:00 dan 20:00 gacha',
     'why.minutes': 'daqiqada arizaga javob',
 
     'contacts.kicker': 'Aloqa',

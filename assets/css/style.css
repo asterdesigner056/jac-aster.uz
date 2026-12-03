@@ -498,7 +498,10 @@ textarea.field__input { min-height: 84px; }
 .why__item:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(0,165,207,.5); }
 .why__item:hover::after { opacity: 1; }
 .why__item .icon { width: 48px; height: 48px; padding: 11px; border-radius: 14px; color: #fff; background: linear-gradient(135deg, var(--blue-mid), var(--blue)); }
-.why__item h3 { margin-top: 18px; font-size: 20px; font-weight: 800; }
+.why__num { margin-top: 18px; display: flex; flex-direction: column; gap: 2px; }
+.why__num b { font-size: 34px; line-height: 1.05; font-weight: 900; letter-spacing: -.02em; background: linear-gradient(135deg, var(--blue-mid), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.why__num span { font-size: 13px; color: var(--muted); }
+.why__item h3 { margin-top: 14px; font-size: 20px; font-weight: 800; }
 .why__item p { margin-top: 8px; color: var(--muted); font-size: 15px; }
 
 /* ---------- 16. КОНТАКТЫ ---------- */
